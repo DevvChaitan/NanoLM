@@ -1,0 +1,15 @@
+run_name: bigram
+model_type: bigram
+data_dir: data/processed/tinystories
+checkpoint_dir: checkpoints
+device: auto
+seed: 42
+block_size: 128
+batch_size: 64
+eval_batch_size: 128
+max_steps: 2000
+eval_interval: 250
+lr: 0.01
+weight_decay: 0.01
+label_smoothing: 0.0
+init_std: 0.02
